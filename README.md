@@ -9,7 +9,7 @@
   <p align="center">
     <a href="https://github.com/nnmeexplt/evil-mochi"><img src="https://img.shields.io/static/v1?label=nnmeexplt&message=Evil-Mochi&color=880808&logo=github"/></a>
     <a href="https://github.com/nnmeexplt"><img src="https://img.shields.io/badge/Profile-333333?logo=refinedgithub&logoColor=black"/></a>
-    <a href="https://espressif.com/en/products/socs/esp32-c3"><img src="https://img.shields.io/badge/ESP32C3-Offensive%20%2B%20Defensive-880808?logo=espressif"/></a>
+    <a href="https://espressif.com/en/products/socs/esp32-c3"><img src="https://img.shields.io/badge/ESP32-Offensive%20%2B%20Defensive-880808?logo=espressif"/></a>
   </p>
 
   <p align="center">
