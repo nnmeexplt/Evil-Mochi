@@ -7,7 +7,7 @@
 |                                                 |
 |Visit: https://evilmochiflasher.pages.dev        |
 |                                                 |
-|Press (Install Firmware) and flash it, thats all | 
+|Select your board and flash it, thats all        | 
 |                                                 |                                               
 |-------------------------------------------------|
 |*BINARIES                                        |
@@ -19,7 +19,8 @@
 |-------------------------------------------------|
 
 
-################## CONNECTIONS ####################         
+
+########## ESP32-C3 BOARDS CONNECTION #############         
 |-------------------------------------------------|     
 ### • DISPLAY                                     |
 |-------------------------------------------------|
@@ -40,22 +41,73 @@
 |   Button OK    | GPIO 1                         |  
 |   Button DOWN  | GPIO 0                         |  
 |                |                                | 
+
+
+
+
+########### ESP32 DEV BOARDS CONNECTION ###########         
+|-------------------------------------------------|     
+### • DISPLAY                                     |
 |-------------------------------------------------|
+| Component      | PIN                            |
+|   VCC          | 3.3V                           | 
+|   GND          | GND                            |  
+|   SDA          | GPIO 21                        |  
+|   SCL          | GPIO 22                        | 
+|-------------------------------------------------| 
 
 |-------------------------------------------------|
-### • BATTERY (OPTIONAL)                          |
+### • OTHERS                                      |                                      
+|-------------------------------------------------|
+| Component      | PIN                            | 
+|     IR LED     | GPIO 16                        | 
+|   Status LED   | GPIO 2 Through a 150Ω resistor |
+|   Button UP    | GPIO 4                         |     
+|   Button OK    | GPIO 18                        |  
+|   Button DOWN  | GPIO 5                         |  
+|                |                                | 
+
+
+
+########### ESP32-S3 BOARDS CONNECTION ############         
+|-------------------------------------------------|     
+### • DISPLAY                                     |
+|-------------------------------------------------|
+| Component      | PIN                            |
+|   VCC          | 3.3V                           | 
+|   GND          | GND                            |  
+|   SDA          | GPIO 8                         |  
+|   SCL          | GPIO 9                         | 
+|-------------------------------------------------| 
+
+|-------------------------------------------------|
+### • OTHERS                                      |                                      
+|-------------------------------------------------|
+| Component      | PIN                            | 
+|     IR LED     | GPIO 16                        | 
+|   Status LED   | GPIO 13 Through a 150Ω resistor|
+|   Button UP    | GPIO 4                         |     
+|   Button OK    | GPIO 10                        |  
+|   Button DOWN  | GPIO 5                         |  
+|                |                                | 
+
+
+
+///////////////////////////////////////////////////
+
+             • BATTERY (OPTIONAL)                          
 |-------------------------------------------------|                         
 | Component      | Connects to                    | 
-| **Battery (+)  | Switch / Leg 1                 | 
-| **Switch / Leg 2** | TP4056 BAT+                |
-| **Battery (−)** | TP4056 BAT−                   |
-| **TP4056 OUT+** | Booster IN+                   |  
-| **TP4056 OUT−** | Booster IN−                   |
-| **Booster OUT+ (5V)** | ESP32 5V / VIN          |
-| **Booster OUT− (GND)** | ESP32 GND              |
+| Battery (+)    | Switch / Leg 1                 | 
+| Switch / Leg 2 | TP4056 BAT+                    |
+| Battery (−)    | TP4056 BAT−                    |
+| TP4056 OUT+    | Booster IN+                    |  
+| TP4056 OUT−    | Booster IN−                    |
+| Booster OUT+ 5V| ESP32 5V / VIN                 |
+| Booster OUT−   | ESP32 GND                      |
 ---------------------------------------------------
 Neccessary only if you're gonna use a custom IR setup 
-like my schematic and not a generic trasmitter module.      
+like my schematic on github and not a generic trasmitter module.      
 
 ------------------------~_~------------------------
       Have fun. Take care. Respect the LAW.
