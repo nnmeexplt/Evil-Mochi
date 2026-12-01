@@ -195,9 +195,43 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
 
 ## 🔗 Connections Pinout      
 
-<img width="1002" height="716" alt="Schematic" src="https://github.com/user-attachments/assets/1b12f727-6605-4ecd-b517-6535a533ed52" />
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/450c3a54-0772-4018-a280-07c64c6f11ed">
+        <img src="https://github.com/user-attachments/assets/450c3a54-0772-4018-a280-07c64c6f11ed"
+             alt="ESP32-C3 DEV BOARDS"
+             width="400"
+             height="250"
+             style="object-fit: contain; border: 1px solid #ccc; border-radius: 8px;">
+      </a>
+      <p><b><i>ESP32-C3 DEV BOARDS</i></b></p>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/6d66a464-59e4-406d-bfdc-e2ee96cf5f0b">
+        <img src="https://github.com/user-attachments/assets/6d66a464-59e4-406d-bfdc-e2ee96cf5f0b"
+             alt="ESP32-S3 BOARDS"
+             width="400"
+             height="250"
+             style="object-fit: contain; border: 1px solid #ccc; border-radius: 8px;">
+      </a>
+      <p><b><i>ESP32-S3 BOARDS</i></b></p>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/131e987a-12e8-4fe5-b5e2-f65cdc238347">
+        <img src="https://github.com/user-attachments/assets/131e987a-12e8-4fe5-b5e2-f65cdc238347"
+             alt="ESP32 DEV BOARDS"
+             width="400"
+             height="250"
+             style="object-fit: contain; border: 1px solid #ccc; border-radius: 8px;">
+      </a>
+      <p><b><i>ESP32 DEV BOARDS</i></b></p>
+    </td>
+  </tr>
+</table>
 
-> **Components Used:** ESP32C3SuperMini, OLED 0.96" Display 128x64 SSD1306, 3x Tactile Push Buttons, 3x TSAL6200 (IR LEDs), 5x Resistors (2x150Ω/3x10Ω), 1x 2n2222 Transistor, 1x On/Off Switch, 1x Status LED and a 3.7v Li Po Battery + TP4056+Booster module
+
+> **Components Used:** OLED 0.96" Display 128x64 SSD1306, 3x Tactile Push Buttons, 3x TSAL6200 (IR LEDs), 5x Resistors (2x150Ω/3x10Ω), 1x 2n2222 Transistor, 1x On/Off Switch, 1x Status LED and a 3.7v Li Po Battery + TP4056+Booster module
 
 ### • DISPLAY
 | Component | Pin |
