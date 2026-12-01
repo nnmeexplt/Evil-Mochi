@@ -23,14 +23,16 @@
 &nbsp;
 <!-- About this Project -->
 # ABOUT THIS PROJECT
-Evil Mochi is a custom ESP32-C3 firmware designed for wireless tools, security testing, and general-purpose hardware utilities. It features Wi-Fi, Bluetooth,IR and ESP-NOW Chat, alongside built-in games and a 128×64 I²C OLED display for an intuitive interface.
+Evil Mochi is a custom firmware originally built for the ESP32-C3, targeting wireless tools, security testing, and general-purpose hardware utilities. It features Wi-Fi, Bluetooth, IR, and ESP-NOW Chat, alongside built-in games and a 128×64 I²C OLED display for an intuitive interface.
+
+It has since grown into a multi-board project, now supporting multiple boards with builds for **ESP32-C3,ESP32-WROOM,ESP32-S3** dev boards.
 
 Combining offensive and defensive capabilities, Evil Mochi provides an accessible platform for enthusiasts, developers, and security researchers to explore wireless technologies, experiment with hardware, and test security configurations in controlled environments.
 
 Beyond its technical features, Evil Mochi has a distinctive visual identity through its custom animated Mochi companion. When idle, Mochi displays expressive animations and changing moods, bringing personality to the interface and making the overall experience more engaging.
 
 > [!NOTE]
-> **Developed and tested on the ESP32-C3 SuperMini**, but works on any ESP32-C3 dev board with the same GPIO wiring.
+> Developed and tested on the **ESP32-C3 SuperMini & ESP32-WROOM**, but should work on any of the boards mentioned
 
 <div>&nbsp;</div>
 
@@ -175,7 +177,7 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
 ##### ⚠️ Some features may violate local laws. Use at your own risk.
 
 ## 🛠️ Hardware Required
-- **ESP32-C3** – Main microcontroller with Wi-Fi and Bluetooth (Either C3 dev board or supermini will work)
+- **ESP32-C3/WROOM/S3** – Main microcontroller with Wi-Fi and Bluetooth (Any ESP32-WROOM/C3/S3 dev board should work)
 - **DISPLAY** – 0.96" I2C OLED display 128x64 (SSD1306)
 - **IR LED Trasmitter** – Either a generic IR trasmitter module or separate IR LEDs wired according to the schematic schematic below
 - **STATUS LED + 1x150Ω resistor** – Any red,green,blue led will work properly
@@ -231,24 +233,216 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
 </table>
 
 
-> **Components Used:** OLED 0.96" Display 128x64 SSD1306, 3x Tactile Push Buttons, 3x TSAL6200 (IR LEDs), 5x Resistors (2x150Ω/3x10Ω), 1x 2n2222 Transistor, 1x On/Off Switch, 1x Status LED and a 3.7v Li Po Battery + TP4056+Booster module
+<br>
 
-### • DISPLAY
-| Component | Pin |
-| :--- | :--- |
-| **VCC** | 3.3V | 
-| **GND** | GND |  
-| **SDA** | GPIO 8 |  
-| **SCL** | GPIO 9 | 
+**ESP32-C3 DEV BOARDS**
+<table align="left">
+  <thead>
+    <tr>
+      <th colspan="2" align="left">• DISPLAY</th>
+    </tr>
+    <tr>
+      <th align="left">Component</th>
+      <th align="left">Pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>VCC</strong></td>
+      <td>3.3V</td>
+    </tr>
+    <tr>
+      <td><strong>GND</strong></td>
+      <td>GND</td>
+    </tr>
+    <tr>
+      <td><strong>SDA</strong></td>
+      <td>GPIO 8</td>
+    </tr>
+    <tr>
+      <td><strong>SCL</strong></td>
+      <td>GPIO 9</td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+<table align="left">
+  <thead>
+    <tr>
+      <th colspan="2" align="left">• OTHERS</th>
+    </tr>
+    <tr>
+      <th align="left">Component</th>
+      <th align="left">Pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>IR LED</strong></td>
+      <td>GPIO 4</td>
+    </tr>
+    <tr>
+      <td><strong>Status LED</strong></td>
+      <td>GPIO 3 (150Ω resistor)</td>
+    </tr>
+    <tr>
+      <td><strong>Button UP</strong></td>
+      <td>GPIO 2</td>
+    </tr>
+    <tr>
+      <td><strong>Button OK</strong></td>
+      <td>GPIO 1</td>
+    </tr>
+    <tr>
+      <td><strong>Button DOWN</strong></td>
+      <td>GPIO 0</td>
+    </tr>
+  </tbody>
+</table>
+<br clear="left"/>
 
-### • Others 
-| Component | Pin |
-| :--- | :--- | 
-| **IR LED** | GPIO 4 | 
-| **Status LED** | GPIO 3 Through a 150Ω resistor |
-| **Button UP** | GPIO 2 |     
-| **Button OK** | GPIO 1 |  
-| **Button DOWN** | GPIO 0 |  
+
+**ESP32 DEV BOARDS**
+<table align="left">
+  <thead>
+    <tr>
+      <th colspan="2" align="left">• DISPLAY</th>
+    </tr>
+    <tr>
+      <th align="left">Component</th>
+      <th align="left">Pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>VCC</strong></td>
+      <td>3.3V</td>
+    </tr>
+    <tr>
+      <td><strong>GND</strong></td>
+      <td>GND</td>
+    </tr>
+    <tr>
+      <td><strong>SDA</strong></td>
+      <td>GPIO 21</td>
+    </tr>
+    <tr>
+      <td><strong>SCL</strong></td>
+      <td>GPIO 22</td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+<table align="left">
+  <thead>
+    <tr>
+      <th colspan="2" align="left">• OTHERS</th>
+    </tr>
+    <tr>
+      <th align="left">Component</th>
+      <th align="left">Pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>IR LED</strong></td>
+      <td>GPIO 16</td>
+    </tr>
+    <tr>
+      <td><strong>Status LED</strong></td>
+      <td>GPIO 2 (150Ω resistor)</td>
+    </tr>
+    <tr>
+      <td><strong>Button UP</strong></td>
+      <td>GPIO 4</td>
+    </tr>
+    <tr>
+      <td><strong>Button OK</strong></td>
+      <td>GPIO 18</td>
+    </tr>
+    <tr>
+      <td><strong>Button DOWN</strong></td>
+      <td>GPIO 5</td>
+    </tr>
+  </tbody>
+</table>
+<br clear="left"/>
+
+
+**ESP32-S3 DEV BOARDS**
+<table align="left">
+  <thead>
+    <tr>
+      <th colspan="2" align="left">• DISPLAY</th>
+    </tr>
+    <tr>
+      <th align="left">Component</th>
+      <th align="left">Pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>VCC</strong></td>
+      <td>3.3V</td>
+    </tr>
+    <tr>
+      <td><strong>GND</strong></td>
+      <td>GND</td>
+    </tr>
+    <tr>
+      <td><strong>SDA</strong></td>
+      <td>GPIO 8</td>
+    </tr>
+    <tr>
+      <td><strong>SCL</strong></td>
+      <td>GPIO 9</td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+<table align="left">
+  <thead>
+    <tr>
+      <th colspan="2" align="left">• OTHERS</th>
+    </tr>
+    <tr>
+      <th align="left">Component</th>
+      <th align="left">Pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>IR LED</strong></td>
+      <td>GPIO 16</td>
+    </tr>
+    <tr>
+      <td><strong>Status LED</strong></td>
+      <td>GPIO 13 (150Ω resistor)</td>
+    </tr>
+    <tr>
+      <td><strong>Button UP</strong></td>
+      <td>GPIO 4</td>
+    </tr>
+    <tr>
+      <td><strong>Button OK</strong></td>
+      <td>GPIO 10</td>
+    </tr>
+    <tr>
+      <td><strong>Button DOWN</strong></td>
+      <td>GPIO 5</td>
+    </tr>
+  </tbody>
+</table>
+<br clear="left"/>
 
 ### • Battery (Aditional) 
 | Component | Connects to | 
@@ -269,17 +463,18 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
 
 <a href="https://evilmochiflasher.pages.dev" style="text-decoration: none; display: inline-block;">
   <div style="border: 1px solid #30363d; border-radius: 8px; padding: 12px; display: inline-block; background-color: #0d1117;">
-    <img src="https://github.com/user-attachments/assets/77a5a177-5a65-4149-86eb-2623d20a80a6" width="700" alt="Evil-Mochi Flasher" style="border-radius: 4px; display: block;">
+    <img src="https://github.com/user-attachments/assets/253f2abc-6a68-403d-844c-fc016da45a75" width="700" alt="Evil-Mochi Flasher" style="border-radius: 4px; display: block;">
   </div>
 </a>
 
+
 I've created a webflasher to make it super easy for you to flash my firmware
 - Visit [Evil-Mochi Flasher](https://evilmochiflasher.pages.dev) or click the **image**
-- Press `Install Firmware` and flash it, thats all.
+- Press `Install Firmware` and flash it, thats all
 - Good luck, Have fun.
 
 ### Flashing via binary files..
-- Download the firmware `.bin` file available on this repository
+- Download the appropiate `.bin` file from the releases
 - Use any flasher of your choice
 - Upload at 0x0 and flash
 
