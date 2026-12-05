@@ -25,7 +25,7 @@
 # ABOUT THIS PROJECT
 Evil Mochi is a custom firmware originally built for the ESP32-C3, targeting wireless tools, security testing, and general-purpose hardware utilities. It features Wi-Fi, Bluetooth, IR, and ESP-NOW Chat, alongside built-in games and a 128×64 I²C OLED display for an intuitive interface.
 
-It has since fully grown into a multi-board project, now supporting multiple boards with builds for **ESP32-C3,<br>ESP32-WROOM, ESP32-S3** dev boards.
+It has since grown into a multi-board project, now supporting multiple boards with builds for all **ESP32-C3**,<br>**ESP32-WROOM**, and **ESP32-S3** dev boards.
 
 Combining offensive and defensive capabilities, Evil Mochi provides an accessible platform for enthusiasts, developers, and security researchers to explore wireless technologies, experiment with hardware, and test security configurations in controlled environments.
 
