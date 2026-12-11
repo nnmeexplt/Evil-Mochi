@@ -77,6 +77,8 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
 | Deauth AP | Scan for nearby networks and deauth only one selected AP |
 | Deauth Client | Scan for nearby networks, pick an access point, then multi-select specific clients |
 | Deauth Evade | A more advanced deauth method that gets past basic router filters and "deauth immunity" |
+| Auth Flood | Fills up the router's client table so legitimate devices are prevented from connecting |
+| Karma Attack | Captures Wi-Fi probe requests and broadcasts a spoofed AP with that SSID to force auto-connects |
 | Rogue AP | Features 5 well known HTML login pages, and you can edit Wi-Fi portal SSID |
 | Evil Twin | Scans for nearby networks, pick an access point then select HTML page |
 | Station Sniffer | Captures probe requests and data frames to see nearby phones/clients |
@@ -168,6 +170,7 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
 | Interface | 4 UI's themes for the Main Menu and 2 variations for the Sub-Menu as well |
 | Brightness | Adjusts how bright or dim your want your screen to appear |
 | Temperature | Shows live the ESP's temperature in °C and °F |
+| Storage | Tracks live flash storage space, free ram available, and active CPU clock speed |
 | Restart | Restart the device if you can't reach the physical RST button |
 | Wipe Data | Completely wipes data saved to NVS partition like settings,scores,etc |
 > **Everything is saved to NVS so its not lost after a reboot.**
