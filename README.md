@@ -493,6 +493,7 @@ I've created a webflasher to make it super easy for you to flash my firmware
 - 💬 Found a bug or have a feature request? Open an [Issue](https://github.com/nnmeexplt/evil-mochi/issues) or dm me directly on [Here](https://tiktok.com/@nnme.dev)
 - ⭐ Like the project? a star on the repo will make a big difference.
 - 🤝 Want to see more projects like this? Drop a follow, it means a lot and keeps me motivated.
+- ☕ You can support me with a [Coffe here](https://ko-fi.com/nnmedev), appreciate it🙌.
 
 **Special thanks to the open-source pentesting community for protocol research and payload inspiration.**
 
