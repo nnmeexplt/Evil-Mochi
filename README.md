@@ -213,8 +213,8 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
       <p><b><i>ESP32-C3 DEV BOARDS</i></b></p>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/user-attachments/assets/6d66a464-59e4-406d-bfdc-e2ee96cf5f0b">
-        <img src="https://github.com/user-attachments/assets/6d66a464-59e4-406d-bfdc-e2ee96cf5f0b"
+      <a href="https://github.com/user-attachments/assets/4af1f58c-347f-43f6-9b7d-53261a73687c">
+        <img src="https://github.com/user-attachments/assets/4af1f58c-347f-43f6-9b7d-53261a73687c"
              alt="ESP32-S3 BOARDS"
              width="400"
              height="250"
@@ -234,7 +234,6 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
     </td>
   </tr>
 </table>
-
 
 <br>
 
