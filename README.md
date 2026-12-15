@@ -220,7 +220,7 @@ Beyond its technical features, Evil Mochi has a distinctive visual identity thro
              height="250"
              style="object-fit: contain; border: 1px solid #ccc; border-radius: 8px;">
       </a>
-      <p><b><i>ESP32-S3 BOARDS</i></b></p>
+      <p><b><i>ESP32-S3 DEV BOARDS</i></b></p>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/user-attachments/assets/131e987a-12e8-4fe5-b5e2-f65cdc238347">
